@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:anoter}",
+            "name": "Debug anoter",
+            "target": "anoter",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug anoter"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:anoter}",
+            "name": "Release anoter",
+            "target": "anoter",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release anoter"
+        }
+    ]
+}
